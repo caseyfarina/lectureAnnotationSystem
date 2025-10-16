@@ -1,0 +1,8 @@
+youtube-transcript-api>=1.2.3
+requests
+beautifulsoup4
+python-dateutil
+anthropic
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
